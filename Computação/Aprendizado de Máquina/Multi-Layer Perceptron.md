@@ -12,7 +12,8 @@ O MLP é um modelo que é constituído de uma camada de entrada, uma camada de s
 ![[Pasted image 20260822223313.png|center|400]]
 
 A rede neural é dividida em um determinado número de $\large L$ camadas, onde um perceptron de uma determinada camada $\large l$ comuta todos os perceptrons da camada anterior com seus pesos locais. Tendo $\large N_l$ o número de perceptrons na camada $\large l$, temos que existem $\large N_{l-1}$ vetores de pesos para cada perceptron em $l$, podemos representar essa relação em duas matrizes, onde a camada $\large l$ é representada pela matriz $\large W^l \in \mathbb R ^{N_l \times N_{l-1}}$ e a matriz $\large b^l \in \mathbb R^{N_l}$:
-$$\large 
+$$
+\large 
 \begin{gather}
 W^l = 
 \begin{bmatrix}

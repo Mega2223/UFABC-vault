@@ -9,7 +9,7 @@ authors: Júlio César
 ---
 ## Definição
 
-A regressão logística é um método de [[Classificação|classificação]][^1] binária que visa encontrar uma relação linear similar a uma [[Regressão Linear|regressão linear simples]], todavia, como a [[Axiomas da probabilidade#A função probabilidade|função p]] deve ser restrita entre 0 e 1, uma regressão linear não cumpriria com os requisitos de uma função probabilidade, para isso usamos a função logística
+A regressão logística é um método de [[Classificação|classificação]][^1] binária que visa encontrar uma relação linear similar a uma [[Regressão Linear|regressão linear simples]], todavia, como a [[Probabilidade#Função Probabilidade|função p]] deve ser restrita entre 0 e 1, uma regressão linear não cumpriria com os requisitos de uma função probabilidade, para isso usamos a função logística
 $$\large
 \begin{gather}
 y \in \{-1,1\}\\ \\

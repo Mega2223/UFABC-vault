@@ -16,5 +16,5 @@ $$\text{dom}(\rho) = [-1,1]$$
 
 ## Fórmula da probabilidade total
 
-Num [[Axiomas da probabilidade#Espaço amostral|espaço amostral]] de $n$ hipóteses $A$:
+Num [[Probabilidade#Espaço amostral|espaço amostral]] de $n$ hipóteses $A$:
 $$P(B) = \sum_{i=1}^n P(B|A_i)P(A_i)$$

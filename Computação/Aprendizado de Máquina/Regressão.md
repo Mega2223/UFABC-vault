@@ -19,7 +19,7 @@ Onde $\large \hat{f}$ é a estimativa de $\large f$, cujo objetivo é gerar o $\
 
 São considerados dois tipos de erro para a avaliação da acurácia, erro reduzível e erro não reduzível, o erro reduzível é o erro que pode ser eliminado com uma $\large\hat{f}$ de melhor precisão, enquanto o erro não reduzível é derivado de $\large\epsilon$ e têm média $\large 0$. Dado um determinado $\large\hat{f}$, temos:
 $$\large E(Y-\hat{Y})^2 = [f(X) - \hat{f}(x)]^2 + \text{Var}(\epsilon)$$
-Onde $\large E(Y-\hat{Y})^2$ é o quadrado do [[Axiomas da probabilidade#Valor esperado|valor esperado]] do erro de $Y$ e a predição de $Y$.
+Onde $\large E(Y-\hat{Y})^2$ é o quadrado do [[Probabilidade#Valor esperado|valor esperado]] do erro de $Y$ e a predição de $Y$.
 
 ## Medindo a acurácia de um modelo
 

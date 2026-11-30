@@ -13,8 +13,7 @@ A análise combinatória é o estudo do comportamento de diferentes tipos de con
 
 ## Arranjos simples
 
-Um arranjo simples é um conjunto **ordenado** de elementos, dado um conjunto de $n$ elementos, todas as possibilidades de subgrupos de tamanho $k$  sem elementos que se repetem se dá por;
-
+Um arranjo simples é um conjunto **ordenado** de elementos, dado um conjunto de $\large n$ elementos, todas as possibilidades de subgrupos de tamanho $\large k$ sem elementos que se repetem se dá por:
 $$\large A^n_k = \frac{n!}{(n-k)!}$$
 ## Arranjos com repetição
 

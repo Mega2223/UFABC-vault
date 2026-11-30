@@ -3,15 +3,22 @@ tags:
   - matemática-discreta
   - matemática
   - estatística
-  - "#matemática-discreta"
 aliases:
   - Arranjos
 authors: Júlio César
 ---
 ## Definição
 
-Quando o espaço amostral é um conjunto discreto de números reais, podemos fazer uma análise discreta do espaço e de uma variável aleatória qualquer $X \in \mathbb{Z}$.
+Uma variável aleatória pode ter um valor numérico, uma variável aleatória é dita discreta se o conjunto de valores que ela pode assumir é finito. De forma geral, definimos a Função de Massa de Probabilidade (FMP) $\large p$ para variáveis aleatórias discretas como a [[probabilidade]] desse valor ser o parâmetro da função, seja $\large X$ uma variável aleatória discreta, temos que a FMP se dá por:
+$$\large p(a) = P(X=a)$$
+Podemos considerar $\large \{x_1,x_2,\dots\}$ o conjunto de possíveis valores de $\large X$. Levando em conta que todos os possíveis resultados precisam ter soma $\large 1$, temos que
 
+$$\Large \sum_{i} p(x_i) = 1$$
+## Valor Esperado
+
+Seja $\large X$ uma variável discreta aleatória com uma função de distribuição $\large p(x)$, o valor esperado de $\large X$ se dá por
+$$\Large E[X] := \sum_{p(x) \gt 0} x \cdot p(x)$$
+// TODO tudo praa baixo daqui é obsoleto
 ## Funções e axiomas
 ### Função de probabilidade / Média ponderada:
 

@@ -11,3 +11,6 @@ $$\begin{align}
 &\large p(1) = P[X=1] = p \\
 &\large p(0) = P[X=0] = 1-p
 \end{align}$$
+$\large X=1$ é dito um sucesso, $\large X = 0$ uma falha.
+
+// TODO pgn 136

@@ -1,0 +1,6 @@
+---
+tags:
+  - incompleto
+  - matemática
+  - computação
+---

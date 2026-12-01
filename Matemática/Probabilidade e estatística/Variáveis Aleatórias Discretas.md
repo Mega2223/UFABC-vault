@@ -18,6 +18,16 @@ $$\Large \sum_{i} p(x_i) = 1$$
 
 Seja $\large X$ uma variável discreta aleatória com uma função de distribuição $\large p(x)$, o valor esperado de $\large X$ se dá por
 $$\Large E[X] := \sum_{p(x) \gt 0} x \cdot p(x)$$
+### Valor Esperado em Funções Reais
+Seja $\large g$ uma função real, $\large X$ uma variável aleatória discreta que pode assumir um dos valores $\large x_i$, temos que a distribuição de probabilidade de $\large g(X)$ se dá por:
+$$\large E[g(X)] = \sum_i g(x_i)p(x_i)$$
+
+## Variância e Desvio Padrão
+
+A variância tende a medir o quanto a distribuição de probabilidade de uma variável aleatória tende a se distanciar do seu [[#valor esperado]]. Seja $\large X$ uma variável aleatoriamente distribuída com $\large \mu = E[X]$, temos que a variância se dá por
+$$\large \text{Var}(X) = E[(x-\mu)^2]$$
+Para variáveis aleatórias discretas, temos que
+$$\large \text{Var}(X) = E[X^2] - E[X] ^ 2$$
 // TODO tudo praa baixo daqui é obsoleto
 ## Funções e axiomas
 ### Função de probabilidade / Média ponderada:

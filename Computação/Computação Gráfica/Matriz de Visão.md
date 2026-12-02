@@ -20,4 +20,5 @@ $$\large \large \mathbf p_\text{cam} := \textbf V \textbf M \mathbf p$$
 Onde $\large \textbf M$ é a matriz de modelo do vértice.
 
 ## Matriz LookAt
-// Incompleto
+// TODO
+

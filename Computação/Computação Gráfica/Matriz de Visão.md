@@ -17,7 +17,7 @@ Onde $\large \textbf R^{-1} = \textbf R^T$. Temos que para um determinado ponto 
 $$\large \mathbf p_\text{cam} := \textbf V \mathbf p$$
 Se $\large \mathbf p$ está no espaço do modelo, temos que 
 $$\large \large \mathbf p_\text{cam} := \textbf V \textbf M \mathbf p$$
-Onde $\large \textbf M$ é a matriz de modelo do vértice.
+Onde $\large \textbf M$ é a [[matriz de modelo]] do vértice.
 
 ## Matriz LookAt
 // TODO

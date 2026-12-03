@@ -1,7 +1,8 @@
 ---
 tags:
   - matemática
-  - incompleto
+  - geometria-analitica
+  - computação-gráfica
 ---
 ## Definição
 
